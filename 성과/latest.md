@@ -1,4 +1,4 @@
-# 성과 (2026-12-03 08:49 KST 수집)
+# 성과 (2026-12-03 08:51 KST 수집)
 
 - threads 계정: followers_count 13, views 21, likes 0, replies 0, reposts 0, quotes 0
 - instagram 계정: followers_count 221, media_count 10
