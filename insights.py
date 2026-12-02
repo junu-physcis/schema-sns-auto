@@ -90,6 +90,7 @@ def main():
                 continue
             m = get(f"{TH}/{ids[0]}", fields="id,timestamp,text,permalink,media_type", access_token=th)
             if not m.get("id"):
+                rep.setdefault("missing", []).append({"예약ID": qid, "id": ids[0], "응답": m.get("error", m)})
                 continue  # 삭제된 글 등
             seen.add(m["id"])
             row = {"채널": "threads", "예약ID": qid, "게시": kst(m.get("timestamp")),
