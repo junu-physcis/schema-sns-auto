@@ -79,6 +79,26 @@ def main():
                    "첫줄": (m.get("text") or "").split("\n")[0][:30], "link": m.get("permalink")}
             row.update(insights(f"{TH}/{m['id']}/insights", ["views", "likes", "replies", "reposts", "quotes", "shares"], th))
             rep["posts"].append(row)
+        # 목록 API가 최근 글을 늦게 보여 주는 경우가 있어, 우리가 올린 본글은 state의 id로 직접 조회해 채운다
+        seen = {m["id"] for m in lst.get("data", []) or []}
+        for qid, st in state.items():
+            ids = st.get("ids") or []
+            item = queue.get(qid) or {}
+            if st.get("status") != "posted" or not ids or item.get("channel") != "threads" or item.get("reply_to"):
+                continue
+            if ids[0] in seen:
+                continue
+            m = get(f"{TH}/{ids[0]}", fields="id,timestamp,text,permalink,media_type", access_token=th)
+            if not m.get("id"):
+                continue  # 삭제된 글 등
+            seen.add(m["id"])
+            row = {"채널": "threads", "예약ID": qid, "게시": kst(m.get("timestamp")),
+                   "첫줄": (m.get("text") or "").split("\n")[0][:30], "link": m.get("permalink")}
+            row.update(insights(f"{TH}/{m['id']}/insights", ["views", "likes", "replies", "reposts", "quotes", "shares"], th))
+            rep["posts"].append(row)
+        th_rows = [r for r in rep["posts"] if r["채널"] == "threads"]
+        th_rows.sort(key=lambda r: r.get("게시") or "", reverse=True)
+        rep["posts"] = th_rows + [r for r in rep["posts"] if r["채널"] != "threads"]
     if ig:
         me = get(ig_me(ig), fields="followers_count,media_count", access_token=ig)
         rep["account"]["instagram"] = {k: me.get(k) for k in ("followers_count", "media_count")}
