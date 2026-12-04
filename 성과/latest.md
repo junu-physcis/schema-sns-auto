@@ -1,6 +1,6 @@
-# 성과 (2026-12-04 17:46 KST 수집)
+# 성과 (2026-12-04 18:46 KST 수집)
 
-- threads 계정: followers_count 13, views 0, likes 0, replies 0, reposts 0, quotes 0
+- threads 계정: followers_count 13, views 1, likes 0, replies 0, reposts 0, quotes 0
 - instagram 계정: followers_count 221, media_count 10
 
 | 채널 | 예약ID | 게시 | 첫 줄 | views | reach | likes | replies | comments | reposts | quotes | shares | saved | follows | profile_visits |
@@ -19,7 +19,7 @@
 | threads | th-02 | 11/27 21:32 | 병점고 학부모님, "1학기 쉬웠으니 기말도 쉽겠지?"  | 83 |  | 1 | 3 |  | 0 | 0 | 0 |  |  |  |
 | threads | th-x02 | 11/27 13:23 | 예비고2 물리, 겨울에 이 순서로 공부해야 고2 첫 시 | 48 |  | 0 | 3 |  | 0 | 0 | 0 |  |  |  |
 | threads | th-01 | 11/27 05:38 | 병점고 · 영덕고 · 청명고 · 태장고 고1 통합과학, | 488 |  | 4 | 4 |  | 0 | 0 | 0 |  |  |  |
-| instagram | ig-1p-01 | 12/01 20:02 | 태장고 고1 통합과학 | 348 | 98 | 2 |  | 0 |  |  | 0 | 0 | 0 | 1 |
+| instagram | ig-1p-01 | 12/01 20:02 | 태장고 고1 통합과학 | 351 | 99 | 2 |  | 0 |  |  | 0 | 0 | 0 | 1 |
 | instagram | ig-B-school-v3 | 11/27 07:24 | 고1/고2 친구들 필독!! | 700 | 232 | 4 |  | 0 |  |  | 3 | 1 | 0 | 10 |
 | instagram | (직접 게시) | 11/26 20:54 | 물리의 왕, 준우T | 529 | 140 | 1 |  | 0 |  |  | 0 | 0 | 0 | 2 |
 | instagram | (직접 게시) | 11/25 17:13 | 진격의 준우쌤 🔥 | 604 | 178 | 2 |  | 0 |  |  | 1 | 0 | 0 | 6 |
