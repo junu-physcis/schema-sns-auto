@@ -1145,7 +1145,7 @@
 - id: ig-09
   channel: instagram
   at: 2026-12-09 19:30
-  hold: false
+  hold: true
   slot: 정보
   text: '영덕고 고1 통합과학 기말,
 
@@ -1351,7 +1351,7 @@
 - id: rl-09
   channel: instagram
   at: 2026-12-10 20:00
-  hold: false
+  hold: true
   slot: 정보
   video: media/rl-09/reel.mp4
   cover: media/rl-09/cover.jpg
