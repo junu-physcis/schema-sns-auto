@@ -1,12 +1,12 @@
-# 성과 (2026-12-08 17:45 KST 수집)
+# 성과 (2026-12-08 18:15 KST 수집)
 
-- threads 계정: followers_count 21, views 3, likes 0, replies 0, reposts 0, quotes 0
+- threads 계정: followers_count 21, views 4, likes 0, replies 0, reposts 0, quotes 0
 - instagram 계정: followers_count 222, media_count 12
 
 | 채널 | 예약ID | 게시 | 첫 줄 | views | reach | likes | replies | comments | reposts | quotes | shares | saved | follows | profile_visits |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | threads | th-n07 | 12/08 10:32 | 객관식만 있는 시험에서 "ㄱ, ㄴ까지 맞고" 틀리는 아 | 67 |  | 0 | 0 |  | 0 | 0 | 0 |  |  |  |
-| threads | th-n06 | 12/07 21:32 | 말이 아니라, 시험지로 보여 드리겠습니다. | 45 |  | 0 | 0 |  | 0 | 0 | 0 |  |  |  |
+| threads | th-n06 | 12/07 21:32 | 말이 아니라, 시험지로 보여 드리겠습니다. | 46 |  | 0 | 0 |  | 0 | 0 | 0 |  |  |  |
 | threads | th-n05 | 12/07 10:32 | 통합과학 점수는 어디서 갈릴까요? 영통 · 동탄 네 학 | 153 |  | 2 | 0 |  | 0 | 0 | 2 |  |  |  |
 | threads | th-n04 | 12/06 21:32 | 이번 주 준우T 수업 안내 한 장으로 정리했어요. | 345 |  | 1 | 0 |  | 0 | 0 | 0 |  |  |  |
 | threads | th-n03 | 12/06 10:32 | 통합과학 물리 파트에서 막히는 아이는, 공식이 아니라  | 159 |  | 1 | 1 |  | 0 | 0 | 0 |  |  |  |
