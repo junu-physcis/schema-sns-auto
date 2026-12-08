@@ -112,6 +112,21 @@ def main():
                    "게시": kst(m.get("timestamp")), "첫줄": (m.get("caption") or "").split("\n")[0][:30], "link": m.get("permalink")}
             row.update(insights(f"{ig_host(ig)}/{m['id']}/insights", names, ig))
             rep["posts"].append(row)
+        seen_ig = {m["id"] for m in lst.get("data", []) or []}
+        for qid, st in state.items():
+            ids = st.get("ids") or []
+            if st.get("status") != "posted" or not ids or (queue.get(qid) or {}).get("channel") != "instagram" or ids[0] in seen_ig:
+                continue
+            m = get(f"{ig_host(ig)}/{ids[0]}", fields="id,timestamp,caption,permalink,media_type,media_product_type", access_token=ig)
+            if not m.get("id"):
+                rep.setdefault("missing", []).append({"예약ID": qid, "id": ids[0], "응답": m.get("error", m)})
+                continue
+            reel = m.get("media_product_type") == "REELS"
+            names = ["reach", "views", "likes", "comments", "shares", "saved", "total_interactions"] + ([] if reel else ["follows", "profile_visits"])
+            row = {"채널": "instagram" + (" 릴스" if reel else ""), "예약ID": qid,
+                   "게시": kst(m.get("timestamp")), "첫줄": (m.get("caption") or "").split("\n")[0][:30], "link": m.get("permalink")}
+            row.update(insights(f"{ig_host(ig)}/{m['id']}/insights", names, ig))
+            rep["posts"].append(row)
 
     os.makedirs("성과", exist_ok=True)
     json.dump(rep, open(f"성과/{now:%Y-%m-%d_%H%M}.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
