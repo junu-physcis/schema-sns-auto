@@ -1298,7 +1298,7 @@
 - id: rl-07
   channel: instagram
   at: 2026-12-08 20:00
-  hold: false
+  hold: true
   slot: 정보
   video: media/rl-07/reel.mp4
   cover: media/rl-07/cover.jpg
