@@ -1906,8 +1906,8 @@
   - media/threads2/th-n18_01.jpg
 - id: th-hit01
   channel: threads
-  at: 2026-12-10 13:30
-  hold: true
+  at: 2026-12-10 12:55
+  hold: false
   slot: 증거
   topic_tag: 통합과학
   text: |
