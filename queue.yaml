@@ -1928,3 +1928,18 @@
     분석 결과 놓치지 않게 팔로우해 두세요.
   images:
   - media/th-hit01/01.jpg
+- id: th-hit01-blog
+  channel: threads
+  at: 2026-12-10 13:05
+  hold: false
+  slot: 증거
+  reply_to: th-hit01
+  text: |
+    병점고 포함 네 학교 시험이 어떻게 다른지, 블로그에 학교별로 정리해 두었어요.
+
+    https://blog.naver.com/physics_edu-16/224494008054
+  replies:
+  - text: |
+      병점고 학교 프린트로 기말을 어떻게 대비하는지도 정리해 두었어요.
+
+      {{bl-03}}
