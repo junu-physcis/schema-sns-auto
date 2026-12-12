@@ -2016,7 +2016,7 @@
 - id: th-hit02c-qa
   channel: threads
   at: 2026-12-12 21:45
-  hold: false
+  hold: true
   reply_to: th-hit02c-mom
   text: '"병점고 시험은 어려운 문제만 풀면 대비되나요?"
 
@@ -2032,7 +2032,7 @@
 - id: th-hit02c-r1
   channel: threads
   at: 2026-12-12 22:05
-  hold: false
+  hold: true
   reply_to: th-hit02c-qa
   text: '이번 병점고 기말, 어느 교재에서 제일 많이 나왔을까요?
 
@@ -2046,7 +2046,7 @@
 - id: th-hit02c-r2
   channel: threads
   at: 2026-12-12 22:25
-  hold: false
+  hold: true
   reply_to: th-hit02c-r1
   text: '2학기 기말인데 1학기 내용도 나올까요?
 
@@ -2060,7 +2060,7 @@
 - id: th-hit02c-r3
   channel: threads
   at: 2026-12-12 22:45
-  hold: false
+  hold: true
   reply_to: th-hit02c-r2
   text: '이번 병점고 기말 평균은 약 64점, 1등급컷은 약 88점으로 보고 있어요.
 
