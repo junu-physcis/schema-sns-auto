@@ -1951,6 +1951,43 @@
   - media/threads2/th-hit02b_08.jpg
   - media/threads2/th-hit02b_09.jpg
   - media/threads2/th-hit02b_10.jpg
+- id: th-hit02c
+  channel: threads
+  at: 2026-12-12 20:55
+  hold: false
+  text: '병점고 갈 거면, 이건 꼭 보고 가세요.
+
+
+    제 수업을 안 듣더라도 알고 가야 해서 공개해요.
+
+
+    병점고 통합과학은 시험지 성격이 확실한 학교예요.
+
+    교과서 구석의 지엽 선지, 등급을 가르는 화학 킬러, 그리고 수업 중 선생님 한마디가 고난도 문항으로 나와요.
+
+
+    이런 학교에서 방향을 모르고 공부하면, 겨울 내내 한 공부가 헛수고가 될 수 있어요.
+
+
+    영통에서 병점고1 내신 인원이 가장 많은 반을 맡으며 매 시험 확인한 패턴이에요.
+
+    이번 기말도 29문항 중 25문항이 시험 전 제 교재에 있었어요.
+
+    ※ 인원: 2026 2학기 영통 단과 기준 · 적중: 황준우 SCHEMA 문항별 적중 판정 기준
+
+
+    그 비결, 아래 사진 10장에 전부 담았어요.'
+  images:
+  - media/threads2/th-hit02c_01.jpg
+  - media/threads2/th-hit02c_02.jpg
+  - media/threads2/th-hit02c_03.jpg
+  - media/threads2/th-hit02c_04.jpg
+  - media/threads2/th-hit02c_05.jpg
+  - media/threads2/th-hit02c_06.jpg
+  - media/threads2/th-hit02c_07.jpg
+  - media/threads2/th-hit02c_08.jpg
+  - media/threads2/th-hit02c_09.jpg
+  - media/threads2/th-hit02c_10.jpg
 - id: th-n15
   channel: threads
   at: 2026-12-14 10:30
