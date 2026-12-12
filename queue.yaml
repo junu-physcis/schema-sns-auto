@@ -1921,7 +1921,7 @@
 - id: th-hit02b
   channel: threads
   at: 2026-12-12 20:48
-  hold: false
+  hold: true
   text: '병점고 통합과학, 점수는 결국 킬러 몇 문항에서 갈려요.
 
 
