@@ -1,0 +1,16 @@
+name: 게시물 상태 조회
+on:
+  workflow_dispatch:
+    inputs:
+      ids: {description: "예약ID 또는 게시물 id, 쉼표로", required: false, default: ""}
+      root: {description: "답글 목록을 볼 본글 예약ID", required: false, default: ""}
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q requests && python probe.py
+        env:
+          THREADS_TOKEN: ${{ secrets.THREADS_TOKEN }}
+          IDS: ${{ inputs.ids }}
+          ROOT: ${{ inputs.root }}
