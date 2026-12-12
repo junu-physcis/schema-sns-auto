@@ -11,7 +11,9 @@ def g(path, **p):
 for q in ids:
     i = (st.get(q) or {}).get("ids", [q])[0]
     print(f"== {q} {i}")
-    print(json.dumps(g(i, fields="id,permalink,text,timestamp,hide_status,is_reply,root_post,replied_to,media_type"), ensure_ascii=False))
+    print(json.dumps(g(i, fields="id,permalink,timestamp,hide_status,is_reply,replied_to,media_type"), ensure_ascii=False))
+    ins = g(f"{i}/insights", metric="views,likes,replies,reposts,quotes,shares")
+    print("INS", q, {d["name"]: (d.get("values") or [{}])[0].get("value", d.get("total_value", {}).get("value")) for d in ins.get("data", [])} if "data" in ins else ins)
 root = os.environ.get("ROOT")
 if root:
     i = (st.get(root) or {}).get("ids", [root])[0]
