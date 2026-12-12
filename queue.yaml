@@ -1883,6 +1883,8 @@
 
 
     예비고2 물리, 1월 2일부터 시작해요.'
+  images:
+  - media/threads2/th-p2-01_01.jpg
 - id: th-p2-02
   channel: threads
   at: 2026-12-15 10:30
@@ -1901,9 +1903,10 @@
 
     학교 프린트에서 출발해 시험 직전까지 교재가 끊기지 않게 짠 결과예요.
 
-    교재 8종과 교재별 적중 수를 한 장으로 붙여 뒀어요.'
+    교재 8종 · 교재별 적중 수와 시험 직전까지 이어지는 교재 흐름을 두 장으로 붙여 뒀어요.'
   images:
   - media/threads2/th-p2-02_01.jpg
+  - media/threads2/th-p2-02_02.jpg
 - id: th-p2-03
   channel: threads
   at: 2026-12-15 21:30
@@ -1937,9 +1940,10 @@
 
     겨울방학 준비도 학교마다 달라야 하는 이유예요.
 
-    학교별로 겨울에 먼저 해 둘 것을 한 장으로 붙여 뒀어요.'
+    학교별로 겨울에 먼저 해 둘 것과 네 학교 비교표를 붙여 뒀어요.'
   images:
   - media/threads2/th-p2-04_01.jpg
+  - media/threads2/th-p2-04_02.jpg
 - id: th-p2-05
   channel: threads
   at: 2026-12-16 21:30
@@ -1960,6 +1964,8 @@
 
 
     이번 겨울엔 그 방식을 제 전공인 고2 물리에서 보여 드릴게요.'
+  images:
+  - media/threads2/th-p2-05_01.jpg
 - id: th-p2-06
   channel: threads
   at: 2026-12-17 10:30
@@ -2051,9 +2057,11 @@
     중학교 땐 아는 만큼 천천히 풀어도 됐지만, 고1부터는 아는 문제를 빨리 넘기는 것도 실력이에요.
 
 
-    예비고1 겨울에 해 둘 시간 연습 3가지를 한 장으로 붙여 뒀어요.'
+    예비고1 겨울에 해 둘 시간 연습 3가지와, 20분에 20문항을 푸는 미니 모의고사 실제 지면을 붙여 뒀어요.'
   images:
   - media/threads2/th-p2-10_01.jpg
+  - media/threads2/th-p2-10_02.jpg
+  - media/threads2/th-p2-10_03.jpg
 - id: th-p2-11
   channel: threads
   at: 2026-12-19 21:30
@@ -2070,8 +2078,12 @@
 
     범위가 넓을수록 개념에서 문제로 바로 이어지는 순서가 없으면 시간이 모자라요.
 
+    22개정 병점고 물리가 어떻게 바뀌었는지 설명회 자료 한 장을 붙여 뒀어요.
+
 
     아이는 지금 물리 개념, 몇 단원까지 자신 있나요?'
+  images:
+  - media/threads2/th-p2-11_01.jpg
 - id: th-p2-12
   channel: threads
   at: 2026-12-20 10:30
@@ -2088,10 +2100,11 @@
 
     한 단원을 네 권으로 끝까지 닫고 다음 단원으로 넘어가요.
 
-    겨울 로드맵과 교재 4종을 두 장으로 붙여 뒀어요.'
+    겨울 로드맵과 교재 4종 실제 내지를 세 장으로 붙여 뒀어요.'
   images:
   - media/threads2/th-p2-12_01.jpg
   - media/threads2/th-p2-12_02.jpg
+  - media/threads2/th-p2-12_03.jpg
 - id: th-p2-13
   channel: threads
   at: 2026-12-20 21:30
@@ -2114,6 +2127,7 @@
     상담은 영통 031-204-1353, 동탄 031-548-0938로 주세요.'
   images:
   - media/threads2/th-p2-13_01.jpg
+  - media/threads2/th-p2-13_02.jpg
 - id: th-n17
   channel: threads
   at: 2026-12-13 10:30
@@ -2130,10 +2144,11 @@
 
     그래서 제 교재 4권 중 하이라이트는 해설지인 리스키마 상세 분석서예요.
 
-    겨울 물리 4단계 로드맵과 실제 내지를 두 장으로 붙여 뒀어요.'
+    상세 분석서 실제 내지와 겨울 4단계 로드맵을 세 장으로 붙여 뒀어요.'
   images:
   - media/threads2/th-n17_01.jpg
   - media/threads2/th-n17_02.jpg
+  - media/threads2/th-n17_03.jpg
 - id: th-n18
   channel: threads
   at: 2026-12-13 21:30
@@ -2158,6 +2173,7 @@
     상담은 영통 031-204-1353, 동탄 031-548-0938로 주세요.'
   images:
   - media/threads2/th-n18_01.jpg
+  - media/threads2/th-n18_02.jpg
 - id: th-hit01
   channel: threads
   at: 2026-12-10 12:55
