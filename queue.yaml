@@ -1988,6 +1988,15 @@
   - media/threads2/th-hit02c_08.jpg
   - media/threads2/th-hit02c_09.jpg
   - media/threads2/th-hit02c_10.jpg
+- id: th-hit02c-blog
+  channel: threads
+  at: 2026-12-12 21:02
+  hold: false
+  reply_to: th-hit02c
+  text: '29문항 전부, 시험지와 교재를 한 문항씩 비교한 전체 분석은 블로그에 정리해 두었어요.
+
+
+    https://blog.naver.com/physics_edu-16/224513455192'
 - id: th-n15
   channel: threads
   at: 2026-12-14 10:30
