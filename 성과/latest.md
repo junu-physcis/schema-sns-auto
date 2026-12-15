@@ -1,6 +1,6 @@
-# 성과 (2026-12-16 00:14 KST 수집)
+# 성과 (2026-12-16 00:29 KST 수집)
 
-- threads 계정: followers_count 36, views 143, likes 0, replies 0, reposts 0, quotes 0
+- threads 계정: followers_count 36, views 144, likes 0, replies 0, reposts 0, quotes 0
 - instagram 계정: followers_count 227, media_count 16
 
 | 채널 | 예약ID | 게시 | 첫 줄 | views | reach | likes | replies | comments | reposts | quotes | shares | saved | follows | profile_visits |
@@ -41,8 +41,8 @@
 | threads | th-02 | 11/27 21:32 | 병점고 학부모님, "1학기 쉬웠으니 기말도 쉽겠지?"  | 95 |  | 1 | 3 |  | 0 | 0 | 0 |  |  |  |
 | threads | th-x02 | 11/27 13:23 | 예비고2 물리, 겨울에 이 순서로 공부해야 고2 첫 시 | 56 |  | 0 | 3 |  | 0 | 0 | 0 |  |  |  |
 | threads | th-01 | 11/27 05:38 | 병점고 · 영덕고 · 청명고 · 태장고 고1 통합과학, | 517 |  | 4 | 4 |  | 0 | 0 | 0 |  |  |  |
-| instagram | (직접 게시) | 12/15 21:31 | 영통 · 동탄 고1 통합과학 · 고2 물리 | 896 | 292 | 2 |  | 0 |  |  | 12 | 0 | 0 | 22 |
-| instagram | (직접 게시) | 12/15 10:07 |  | 445 | 136 | 11 |  | 0 |  |  | 1 | 0 | 0 | 8 |
+| instagram | (직접 게시) | 12/15 21:31 | 영통 · 동탄 고1 통합과학 · 고2 물리 | 962 | 346 | 2 |  | 1 |  |  | 12 | 0 | 0 | 25 |
+| instagram | (직접 게시) | 12/15 10:07 |  | 448 | 139 | 11 |  | 0 |  |  | 1 | 0 | 0 | 8 |
 | instagram | ig-hit-byeongjeom | 12/12 13:42 | 병점고 기말 29문항 중 25문항, | 488 | 119 | 6 |  | 0 |  |  | 3 | 0 | 0 | 3 |
 | instagram | ig-1p-03 | 12/11 19:32 | 고1 통합과학 기말 3일 전, | 366 | 99 | 1 |  | 0 |  |  | 1 | 0 | 0 | 4 |
 | instagram | ig-1p-02 | 12/06 19:32 | 청명고 고1 통합과학, 최고 배점 3문항이 전부 화학  | 456 | 128 | 2 |  | 0 |  |  | 0 | 0 | 0 | 5 |
