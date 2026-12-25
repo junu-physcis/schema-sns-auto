@@ -1,12 +1,12 @@
-# 성과 (2026-12-25 17:46 KST 수집)
+# 성과 (2026-12-25 18:20 KST 수집)
 
-- threads 계정: followers_count 54, views 3, likes 0, replies 0, reposts 0, quotes 0
+- threads 계정: followers_count 54, views 10, likes 0, replies 0, reposts 0, quotes 0
 - instagram 계정: followers_count 232, media_count 17
 
 | 채널 | 예약ID | 게시 | 첫 줄 | views | reach | likes | replies | comments | reposts | quotes | shares | saved | follows | profile_visits |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | threads | th-q09 | 12/25 10:32 | 고2 물리, 겨울에 한 번 훑어만 두면 될까요? | 63 |  | 0 | 0 |  | 0 | 0 | 0 |  |  |  |
-| threads | th-q08 | 12/24 21:32 | 고2 물리를 선택할지 고민이라면, 무엇을 보고 정하면  | 262 |  | 0 | 0 |  | 1 | 0 | 4 |  |  |  |
+| threads | th-q08 | 12/24 21:32 | 고2 물리를 선택할지 고민이라면, 무엇을 보고 정하면  | 264 |  | 0 | 0 |  | 1 | 0 | 4 |  |  |  |
 | threads | th-q07 | 12/24 10:32 | 통합과학 화학 계산, 공식만 외우면 풀 수 있을까요? | 340 |  | 0 | 0 |  | 0 | 0 | 1 |  |  |  |
 | threads | th-q06 | 12/23 21:32 | 방학인데 아이가 늦잠만 잘 때, 깨워야 할까요? | 39 |  | 0 | 1 |  | 0 | 0 | 0 |  |  |  |
 | threads | th-q05 | 12/23 10:32 | 예비고1 겨울 통합과학, 어느 학교 시험을 기준으로 준 | 125 |  | 0 | 0 |  | 0 | 0 | 0 |  |  |  |
