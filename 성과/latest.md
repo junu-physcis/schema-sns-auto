@@ -1,6 +1,6 @@
-# 성과 (2026-12-26 17:46 KST 수집)
+# 성과 (2026-12-26 18:14 KST 수집)
 
-- threads 계정: followers_count 54, views 0, likes 0, replies 0, reposts 0, quotes 0
+- threads 계정: followers_count 54, views 1, likes 0, replies 0, reposts 0, quotes 0
 - instagram 계정: followers_count 232, media_count 17
 
 | 채널 | 예약ID | 게시 | 첫 줄 | views | reach | likes | replies | comments | reposts | quotes | shares | saved | follows | profile_visits |
